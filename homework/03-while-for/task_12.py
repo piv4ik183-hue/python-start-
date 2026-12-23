@@ -28,3 +28,12 @@
 #     Слов: 0
 
 # Решение
+
+text = input("Фраза: ")
+count = 0
+if text != "":
+    count = 1
+for char in text:
+    if char == " ":
+        count += 1
+print("Слов:", count)
