@@ -43,3 +43,15 @@
 #     Кешбэк: 0.00 руб.
 
 # Решение
+
+category = input("Категория: ")
+price = float(input("Сумма покупки, руб.: "))
+if category == "азс":
+    rate = 5
+elif category == "аптека":
+    rate = 3
+elif category == "супермаркет":
+    rate = 1
+else:
+    rate = 0
+print(f"Кешбэк: {price * rate / 100:.2f} руб.")

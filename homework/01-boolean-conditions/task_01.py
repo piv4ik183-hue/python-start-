@@ -39,3 +39,8 @@
 #     False
 
 # Решение
+
+stock = int(input("Остаток на складе, шт.: "))
+price = float(input("Цена товара, руб.: "))
+money = float(input("Деньги у покупателя, руб.: "))
+print(stock > 0 and money >= price)

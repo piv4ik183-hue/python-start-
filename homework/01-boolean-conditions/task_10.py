@@ -49,3 +49,14 @@
 #     Допущен: False
 
 # Решение
+
+attendance = float(input("Посещаемость, %: "))
+labs = int(input("Сдано лабораторных: "))
+debt = float(input("Долг по оплате, руб.: "))
+attended = attendance >= 75
+passed = labs >= 8
+paid = debt == 0
+print("Посещаемость:", attended)
+print("Лабораторные:", passed)
+print("Нет долга:", paid)
+print("Допущен:", attended and passed and paid)
