@@ -32,3 +32,7 @@
 #   4) d
 
 # Решение
+
+products = [input(), input(), input(), input()]
+for i, product in enumerate(products, 1):
+    print(f"{i}) {product}")

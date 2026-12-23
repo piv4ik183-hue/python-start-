@@ -32,3 +32,11 @@
 #   
 
 # Решение
+
+
+n = int(input())
+records = []
+for i in range(n):
+    records.append(input())
+for record in reversed(records):
+    print(record)

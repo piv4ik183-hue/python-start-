@@ -32,3 +32,13 @@
 #   Жары не было
 
 # Решение
+
+n = int(input())
+hot = []
+for i in range(n):
+    temp = int(input())
+    hot.append(temp > 30)
+if any(hot):
+    print("Жара была")
+else:
+    print("Жары не было")

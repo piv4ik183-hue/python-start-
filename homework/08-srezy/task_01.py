@@ -30,3 +30,7 @@
 #   [7, 7, 7]
 
 # Решение
+
+
+orders = [int(input()), int(input()), int(input()), int(input()), int(input()), int(input())]
+print(orders[:3])

@@ -39,3 +39,15 @@
 #   Всего: 1
 
 # Решение
+
+n = int(input())
+first = []
+for i in range(n):
+    first.append(int(input()))
+n = int(input())
+second = []
+for i in range(n):
+    second.append(int(input()))
+first.extend(second)
+print(first)
+print("Всего:", len(first))

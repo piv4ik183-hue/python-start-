@@ -32,3 +32,8 @@
 #   Всего шагов: 0
 
 # Решение
+
+total = 0
+for day in range(7):
+    total += int(input())
+print("Всего шагов:", total)

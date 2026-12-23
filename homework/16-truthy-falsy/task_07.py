@@ -35,3 +35,15 @@
 #   Все ответы пустые
 
 # Решение
+
+
+n = int(input())
+answers = []
+for i in range(n):
+    answers.append(input())
+for i, answer in enumerate(answers, 1):
+    if answer:
+        print(f"Первый ответ: №{i}, {answer}")
+        break
+else:
+    print("Все ответы пустые")

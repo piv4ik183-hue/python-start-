@@ -26,3 +26,11 @@
 #   []
 
 # Решение
+
+
+n = int(input())
+answers = []
+for i in range(n):
+    answers.append(input())
+print("Убран:", answers.pop())
+print(answers)

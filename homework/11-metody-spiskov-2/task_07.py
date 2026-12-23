@@ -30,3 +30,12 @@
 #   Исходный: [10, 30, 20]
 
 # Решение
+
+n = int(input())
+scores = []
+for i in range(n):
+    scores.append(int(input()))
+best = scores.copy()
+best.sort(reverse=True)
+print("Лучшие:", best[:3])
+print("Исходный:", scores)

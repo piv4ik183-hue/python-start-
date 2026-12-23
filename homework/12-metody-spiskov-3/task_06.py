@@ -43,3 +43,12 @@
 #   ['а', 'в']
 
 # Решение
+
+n = int(input())
+records = []
+for i in range(n):
+    records.append(input())
+first = int(input())
+last = int(input())
+del records[first - 1:last]
+print(records)

@@ -24,3 +24,10 @@
 #   []
 
 # Решение
+
+n = int(input())
+products = []
+for i in range(n):
+    products.append(input())
+del products[-1]
+print(products)

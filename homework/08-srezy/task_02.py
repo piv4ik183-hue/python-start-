@@ -30,3 +30,7 @@
 #   [1, 1]
 
 # Решение
+
+
+values = [int(input()), int(input()), int(input()), int(input()), int(input()), int(input())]
+print(values[-2:])

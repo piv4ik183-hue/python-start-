@@ -38,3 +38,10 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+
+scores = [int(input()), int(input()), int(input()), int(input()), int(input())]
+middle = scores[1:-1]
+total = 0
+for score in middle:
+    total += score
+print(f"Итоговая оценка: {total / 3:.2f}")

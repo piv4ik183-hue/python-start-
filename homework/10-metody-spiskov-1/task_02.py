@@ -20,3 +20,8 @@
 #   [1, 1041, 1042, 1043]
 
 # Решение
+
+order = int(input())
+orders = [1041, 1042, 1043]
+orders.insert(0, order)
+print(orders)

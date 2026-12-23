@@ -33,3 +33,11 @@
 #   Закончилось позиций: 0
 
 # Решение
+
+n = int(input())
+count = 0
+for i in range(n):
+    stock = int(input())
+    if not stock:
+        count += 1
+print("Закончилось позиций:", count)

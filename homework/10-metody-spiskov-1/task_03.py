@@ -29,3 +29,11 @@
 #   [101, 102, 103, 999]
 
 # Решение
+
+n = int(input())
+delivery = []
+for i in range(n):
+    delivery.append(int(input()))
+boxes = [101, 102, 103]
+boxes.extend(delivery)
+print(boxes)

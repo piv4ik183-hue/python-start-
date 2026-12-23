@@ -29,3 +29,14 @@
 #   С конца:
 
 # Решение
+
+
+days = input()
+even = slice(None, None, 2)
+back = slice(None, None, -1)
+if days:
+    print("Через день:", days[even])
+    print("С конца:", days[back])
+else:
+    print("Через день:")
+    print("С конца:")

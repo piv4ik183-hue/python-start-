@@ -26,3 +26,8 @@
 #   Призёры: XYZ
 
 # Решение
+
+
+teams = input()
+winners = slice(3)
+print("Призёры:", teams[winners])

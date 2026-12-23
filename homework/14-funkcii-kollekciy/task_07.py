@@ -35,3 +35,15 @@
 #   Пустых позиций нет
 
 # Решение
+
+n = int(input())
+stocks = []
+for i in range(n):
+    stocks.append(int(input()))
+found = False
+for i, stock in enumerate(stocks, 1):
+    if stock == 0:
+        print(i)
+        found = True
+if not found:
+    print("Пустых позиций нет")

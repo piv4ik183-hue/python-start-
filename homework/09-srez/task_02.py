@@ -24,3 +24,11 @@
 #   Цвет: WHT
 
 # Решение
+
+code = input()
+kind = slice(2)
+number = slice(3, 7)
+color = slice(-3, None)
+print("Вид:", code[kind])
+print("Номер:", code[number])
+print("Цвет:", code[color])

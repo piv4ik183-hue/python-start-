@@ -26,3 +26,10 @@
 #   
 
 # Решение
+
+n = int(input())
+for i in range(2, n + 1, 2):
+    if i > 2:
+        print(" ", end="")
+    print(i, end="")
+print()

@@ -28,3 +28,8 @@
 #   Телефон для связи: не указан
 
 # Решение
+
+mobile = input()
+home = input()
+work = input()
+print("Телефон для связи:", mobile or home or work or "не указан")

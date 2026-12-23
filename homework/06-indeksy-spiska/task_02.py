@@ -32,3 +32,7 @@
 #   3: 5
 
 # Решение
+
+values = [int(input()), int(input()), int(input()), int(input())]
+for i in range(len(values)):
+    print(f"{i}: {values[i]}")

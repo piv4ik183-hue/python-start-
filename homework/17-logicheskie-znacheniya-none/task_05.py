@@ -35,3 +35,11 @@
 #   Контакт: нет контактов
 
 # Решение
+
+nick = input()
+city = input()
+phone = input()
+email = input()
+print("Ник:", nick or "аноним")
+print("Город:", city or "не указан")
+print("Контакт:", phone or email or "нет контактов")

@@ -30,3 +30,11 @@
 #   Сумма: 3
 
 # Решение
+
+
+
+sales = [int(input()), int(input()), int(input()), int(input()), int(input()), int(input())]
+total = 0
+for i in range(0, len(sales), 2):
+    total += sales[i]
+print("Сумма:", total)

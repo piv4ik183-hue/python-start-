@@ -32,3 +32,10 @@
 #   Рабочий день
 
 # Решение
+
+day = int(input())
+holidays = [1, 2, 3, 4, 5, 6, 7, 8]
+if day in holidays:
+    print("Праздник")
+else:
+    print("Рабочий день")

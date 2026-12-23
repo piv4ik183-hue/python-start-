@@ -32,3 +32,6 @@
 #   [9, 7, 5, 3]
 
 # Решение
+
+sales = [int(input()), int(input()), int(input()), int(input()), int(input()), int(input()), int(input())]
+print(sales[::2])

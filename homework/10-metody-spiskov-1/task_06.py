@@ -46,3 +46,15 @@
 #   [70]
 
 # Решение
+
+
+n = int(input())
+prices = []
+for i in range(n):
+    prices.append(int(input()))
+price = int(input())
+pos = 0
+while pos < n and prices[pos] < price:
+    pos += 1
+prices.insert(pos, price)
+print(prices)
